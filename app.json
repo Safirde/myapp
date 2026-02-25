@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "signmate",
+    "slug": "signmate",
+    "version": "1.0.0",
+    "scheme": "signmate",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff",
+        "package": "com.safirdee_1991.signmate"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.safirdee_143.signmate"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "googleWebClientId": "384223237262-v20tq25qgbc7krk5pvj35o5n1diu1mua.apps.googleusercontent.com",
+      "googleAndroidClientId": "",
+      "googleIosClientId": "",
+      "googleExpoClientId": "384223237262-piilt9g1gripot3bcoarrgeu2npr29gb.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "fb6e4bb0-3872-4034-b856-ea4419622559"
+      }
+    },
+    "plugins": [
+      "expo-video",
+      "expo-web-browser"
+    ]
+  }
+}
